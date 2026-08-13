@@ -1,7 +1,7 @@
 # 👋 Hi, I'm M.Hemanth Manikhanta Kumar
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Sumanth4411/Sumanth4411/main/file_000000003ac0722fae2805bda0902464.png" 
+  <img src="WhatsApp Image 2026-08-13 at 10.01.44 AM.jpeg" 
        alt="M.Hemanth Manikhanta Kumar" 
        width="180"
        style="border-radius: 50%;">
